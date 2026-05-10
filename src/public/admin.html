@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" type="text/css" href="styles/style.css">
+  <link rel="stylesheet" type="text/css" href="styles/media.css">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <title>Админ-панель — The Fluff Network</title>
+</head>
+<body>
+  <nav class="TopNav">
+    <div class="TopNavInner">
+      <a class="TopNavLogo" href="/">
+        🐾 <span>The Fluff Network</span>
+      </a>
+
+      <div class="TopNavLinks">
+        <a class="TopNavLink" href="/">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10l-8-8-8 8"/><path d="M4 10v9a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-9"/><path d="M9 21v-7h6v7"/><line x1="15" y1="4" x2="15" y2="6"/></svg>
+          <span>Главная</span>
+        </a>
+        <a class="TopNavLink" href="/users.html">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          <span>Пользователи</span>
+        </a>
+        <a class="TopNavLink active" href="/admin">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 9.5-8 10-4.5-.5-8-5-8-10V6l8-4z"/><path d="M9 12l2 2 4-4"/></svg>
+          <span>Админ</span>
+        </a>
+        <a class="TopNavLink" href="/appeals.html">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          <span>Апелляции</span>
+        </a>
+        <a class="TopNavLink" href="/auth/discord">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.492c-1.53-.69-3.17-1.2-4.885-1.49a.075.075 0 0 0-.079.036c-.21.369-.444.85-.608 1.23a18.6 18.6 0 0 0-5.487 0a12 12 0 0 0-.617-1.23A.08.08 0 0 0 8.562 3c-1.714.29-3.354.8-4.885 1.491a.1.1 0 0 0-.032.027C.533 9.093-.32 13.555.099 17.961a.08.08 0 0 0 .031.055a20 20 0 0 0 5.993 2.98a.08.08 0 0 0 .084-.026a14 14 0 0 0 1.226-1.963a.074.074 0 0 0-.041-.104a13 13 0 0 1-1.872-.878a.075.075 0 0 1-.008-.125q.19-.14.372-.287a.08.08 0 0 1 .078-.01c3.927 1.764 8.18 1.764 12.061 0a.08.08 0 0 1 .079.009q.18.148.372.288a.075.075 0 0 1-.006.125q-.895.515-1.873.877a.075.075 0 0 0-.041.105c.36.687.772 1.341 1.225 1.962a.08.08 0 0 0 .084.028a20 20 0 0 0 6.002-2.981a.08.08 0 0 0 .032-.054c.5-5.094-.838-9.52-3.549-13.442a.06.06 0 0 0-.031-.028"/></svg>
+          <span>Войти</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main">
+    <div class="AdminPage">
+      <h2 style="margin-top: 0;">Админ-панель</h2>
+
+      <div class="AdminTabs" id="adminTabs">
+        <button class="AdminTab active" data-tab="users"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg> <span>Администраторы</span></button>
+        <button class="AdminTab" data-tab="ranks"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 9.5-8 10-4.5-.5-8-5-8-10V6l8-4z"/><path d="M9 12l2 2 4-4"/></svg> <span>Ранги</span></button>
+        <button class="AdminTab" data-tab="appeals"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M9 14l2 2 4-4"/></svg> <span>Апелляции</span></button>
+        <button class="AdminTab" data-tab="logs"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg> <span>Логи</span></button>
+        <button class="AdminTab" data-tab="settings"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg> <span>Настройки</span></button>
+      </div>
+
+      <div class="AdminPanel active" id="panel-users">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;">
+          <h3 style="margin:0;">Администраторы сервера</h3>
+          <button class="button small glass" id="refreshDataBtn"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg> Обновить</button>
+        </div>
+        <div class="UsersCard">
+          <div class="UsersHeader">
+            <div></div>
+            <div>Ранг</div>
+            <div>Ник</div>
+            <div>ID</div>
+          </div>
+          <div class="UsersList" id="adminUsersList">
+            <div class="Spinner"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="AdminPanel" id="panel-ranks">
+        <h3>Ранги сервера</h3>
+        <div id="ranksContainer">
+          <div class="Spinner"></div>
+        </div>
+      </div>
+
+      <div class="AdminPanel" id="panel-appeals">
+        <h3>Управление апелляциями</h3>
+        <div id="adminAppealsList"></div>
+        <div class="Spinner" id="appealsLoading"></div>
+      </div>
+
+      <div class="AdminPanel" id="panel-logs">
+        <h3>Журнал действий</h3>
+        <div class="LogsContainer" id="adminLogs">
+          <div class="Spinner"></div>
+        </div>
+      </div>
+
+      <div class="AdminPanel" id="panel-settings">
+        <h3>Настройки сервера</h3>
+        <div class="AppealCard" style="max-width: 100%;">
+          <div class="FormGroup">
+            <label class="FormLabel">Discord Webhook URL</label>
+            <input type="text" id="settingsWebhook" class="FormInput" placeholder="URL вебхука для уведомлений">
+          </div>
+          <div class="FormGroup" style="margin-top: 16px;">
+            <label class="FormLabel">ID гильдии (сервера)</label>
+            <input type="text" id="settingsGuildId" class="FormInput" placeholder="Discord Guild ID">
+          </div>
+          <div style="margin-top: 20px;">
+            <button class="button accent" id="syncMembersBtn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg> Синхронизировать участников</button>
+          </div>
+          <div id="syncResult" style="margin-top: 12px; display: none;"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="toast" class="Toast">
+    <span id="toastMessage"></span>
+  </div>
+
+  <script src="scripts/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+name: landing-staging
+
+services:
+  landing:
+    image: ghcr.io/thefluffnetwork/landing:${GIT_COMMIT_HASH:-latest}
+
+    labels:
+      traefik.http.routers.landing.middlewares: auth-redirect
+
+    environment:
+      APP_MODE: production
+
+      SESSION_SECRET_KEY: ${SESSION_SECRET_KEY}

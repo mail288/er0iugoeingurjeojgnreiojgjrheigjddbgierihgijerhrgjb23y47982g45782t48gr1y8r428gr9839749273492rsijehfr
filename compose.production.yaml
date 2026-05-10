@@ -1,0 +1,10 @@
+name: landing-production
+
+services:
+  landing:
+    image: ghcr.io/thefluffnetwork/landing:${GIT_COMMIT_HASH:-latest}
+
+    environment:
+      APP_MODE: production
+
+      SESSION_SECRET_KEY: ${SESSION_SECRET_KEY}

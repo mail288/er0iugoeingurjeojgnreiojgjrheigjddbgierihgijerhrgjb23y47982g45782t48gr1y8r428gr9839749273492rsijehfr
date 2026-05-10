@@ -1,0 +1,3 @@
+[submodule "ingress"]
+	path = ingress
+	url = https://github.com/thefluffnetwork/ingress.git

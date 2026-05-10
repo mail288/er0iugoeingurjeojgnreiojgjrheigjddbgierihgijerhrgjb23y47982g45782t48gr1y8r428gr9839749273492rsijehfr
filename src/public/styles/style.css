@@ -1,0 +1,1767 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap");
+
+:root {
+  --bg: #0a0a0a;
+  --bg-secondary: #111111;
+  --bg-tertiary: #1a1a1a;
+  --text: #ffffff;
+  --text-secondary: #cccccc;
+  --muted: #888888;
+  --border: rgba(255, 255, 255, 0.1);
+  --border-light: rgba(255, 255, 255, 0.18);
+  --button-bg: rgba(255, 255, 255, 0.08);
+  --button-fg: #ffffff;
+  --button-hover-bg: rgba(255, 255, 255, 0.14);
+  --panel: rgba(255, 255, 255, 0.045);
+  --panel-hover: rgba(255, 255, 255, 0.09);
+  --glass: rgba(255, 255, 255, 0.05);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --shadow: rgba(0, 0, 0, 0.6);
+  --shadow-lg: rgba(0, 0, 0, 0.8);
+  --accent: #ffffff;
+  --accent-hover: #e0e0e0;
+  --accent-gradient: linear-gradient(135deg, #ffffff, #cccccc);
+  --accent-subtle: rgba(255, 255, 255, 0.1);
+  --success: #4ade80;
+  --danger: #f87171;
+  --warning: #fbbf24;
+  --info: #60a5fa;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-2xl: 24px;
+}
+
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  padding-top: 72px;
+}
+
+::selection {
+  background: var(--accent-subtle);
+  color: var(--accent);
+}
+
+.TopNav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 900;
+  background: var(--bg-secondary);
+  border-bottom: 1px solid var(--border);
+  padding: 0 24px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.TopNavInner {
+  max-width: 1200px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.TopNavLogo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 800;
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+.TopNavLogo svg {
+  width: 28px;
+  height: 28px;
+}
+
+.TopNavLinks {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  overflow-x: auto;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.TopNavLinks::-webkit-scrollbar {
+  display: none;
+}
+
+.TopNavLink {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  color: var(--text-secondary);
+  font-weight: 600;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.TopNavLink:hover {
+  color: var(--text);
+  background: var(--button-bg);
+}
+
+.TopNavLink.active {
+  color: #fff;
+  background: var(--button-bg);
+}
+
+.TopNavLink svg {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+.NavThemeToggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-md);
+  background: var(--button-bg);
+  border: 1px solid var(--border);
+  color: var(--text);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.NavThemeToggle:hover {
+  background: var(--button-hover-bg);
+}
+
+.NavThemeToggle svg {
+  width: 18px;
+  height: 18px;
+}
+
+.button {
+  background: var(--button-bg);
+  border: 1px solid var(--border);
+  color: var(--button-fg);
+  padding: 10px 22px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  user-select: none;
+}
+
+.button:hover {
+  background: var(--button-hover-bg);
+  border-color: var(--border-light);
+}
+
+.button.accent {
+  background: var(--button-bg);
+  color: var(--text);
+  border-color: var(--border);
+}
+
+.button.accent:hover {
+  background: var(--button-hover-bg);
+}
+
+.button.success {
+  background: var(--success);
+  color: #fff;
+  border-color: transparent;
+}
+.button.danger {
+  background: var(--danger);
+  color: #fff;
+  border-color: transparent;
+}
+.button.warning {
+  background: var(--warning);
+  color: #000;
+  border-color: transparent;
+}
+
+.button.glass {
+  background: var(--glass);
+  border-color: var(--glass-border);
+}
+
+.button.glass:hover {
+  background: var(--panel-hover);
+}
+
+.button.small {
+  padding: 6px 14px;
+  font-size: 13px;
+}
+.button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  transform: none;
+}
+.button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+#main {
+  min-height: calc(100vh - 72px);
+}
+
+#MainBot {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 24px;
+  min-height: 70vh;
+  gap: 60px;
+}
+
+#MainBot > img {
+  height: 400px;
+  width: 400px;
+  border-radius: var(--radius-2xl);
+  object-fit: cover;
+  box-shadow: 0 30px 80px var(--shadow);
+}
+
+.LogoText {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  flex: 1;
+}
+
+.LogoText h1 {
+  font-size: 2.6rem;
+  margin: 0;
+  line-height: 1.15;
+  color: var(--text);
+}
+
+.LogoText h3 {
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--text-secondary);
+  margin: 0;
+  line-height: 1.7;
+  max-width: 600px;
+}
+
+.TopActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 8px 0;
+}
+
+.LogoText > nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.LogoText > nav .button svg {
+  height: 20px;
+  width: auto;
+}
+
+#AboutBox {
+  padding: 80px 0;
+  position: relative;
+}
+
+#AboutBox::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: var(--border);
+}
+
+#about {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+#about > h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin: 0 0 50px;
+  color: var(--text);
+}
+
+.AboutCard {
+  display: flex;
+  gap: 50px;
+  padding: 40px 0;
+  align-items: center;
+}
+
+.AboutCard:nth-child(even) {
+  flex-direction: row-reverse;
+}
+
+.AboutCard > div {
+  flex: 1;
+}
+
+.AboutCard > div h2 {
+  font-size: 1.8rem;
+  margin: 0 0 12px;
+  color: var(--text);
+}
+
+.AboutCard > div p {
+  color: var(--text-secondary);
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.AboutCard > img {
+  width: 320px;
+  height: 240px;
+  border-radius: var(--radius-xl);
+  object-fit: cover;
+  border: 1px solid var(--border);
+  box-shadow: 0 16px 40px var(--shadow);
+}
+
+.StatsCard {
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-2xl);
+  padding: 48px 40px;
+  margin: 50px auto 0;
+  max-width: 900px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.StatsCard > h2 {
+  width: 100%;
+  text-align: center;
+  margin: 0 0 16px;
+  font-size: 1.5rem;
+  color: var(--text);
+}
+
+.StatBox {
+  text-align: center;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 28px 24px;
+  width: 180px;
+  cursor: default;
+}
+
+.StatBox:hover {
+  border-color: var(--border-light);
+}
+
+.StatBox svg {
+  height: 32px;
+  width: 32px;
+  margin-bottom: 8px;
+  opacity: 0.7;
+}
+
+.StatBox h3 {
+  margin: 4px 0;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.counter {
+  font-size: 1.8rem;
+  font-weight: 900;
+  color: var(--text);
+}
+
+#footer {
+  padding: 60px 24px 40px;
+  border-top: 1px solid var(--border);
+  position: relative;
+}
+
+#FooterBox {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+#FooterBox > nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 32px;
+}
+
+#FooterBox > nav .button {
+  padding: 10px 14px;
+  background: transparent;
+  border-color: transparent;
+  color: var(--text-secondary);
+}
+
+#FooterBox > nav .button:hover {
+  color: var(--text);
+  background: var(--button-bg);
+}
+
+#FooterBox > nav .button svg {
+  height: 20px;
+  width: 20px;
+}
+
+#FooterBox > p {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 32px 0;
+}
+
+.Muted {
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.UserGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+  padding: 10px 0;
+}
+
+.UserGridCard {
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-xl);
+  padding: 28px 20px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.UserGridCard:hover {
+  border-color: var(--border-light);
+}
+
+.UserGridAvatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin: 0 auto 16px;
+  overflow: hidden;
+  border: 3px solid var(--glass-border);
+  background: var(--bg);
+  box-shadow: 0 8px 24px var(--shadow);
+}
+
+.UserGridAvatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.UserGridName {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.UserGridRank {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  font-weight: 600;
+  display: inline-block;
+  padding: 4px 14px;
+  background: var(--panel);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+}
+
+.ProfilePage {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 40px 24px 80px;
+}
+
+.ProfileCard {
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-2xl);
+  padding: 48px 40px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 24px 64px var(--shadow-lg);
+}
+
+.ProfileCardAvatar {
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+  margin: 0 auto 20px;
+  overflow: hidden;
+  border: 4px solid var(--glass-border);
+  background: var(--bg);
+  box-shadow: 0 12px 32px var(--shadow);
+  position: relative;
+}
+
+.ProfileCardAvatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ProfileCardName {
+  font-size: 2rem;
+  font-weight: 900;
+  margin-bottom: 4px;
+}
+
+.ProfileCardRank {
+  display: inline-block;
+  padding: 6px 18px;
+  background: var(--button-bg);
+  color: var(--text);
+  border-radius: var(--radius-lg);
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.ProfileCardId {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.ProfileCardStatus {
+  font-size: 1rem;
+  padding: 8px 18px;
+  background: var(--panel);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.ProfileCardBio {
+  color: var(--text-secondary);
+  line-height: 1.8;
+  max-width: 500px;
+  margin: 0 auto 24px;
+  font-size: 0.95rem;
+}
+
+.ProfileLinks {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.ProfileLink {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.ProfileLink:hover {
+  border-color: var(--border-light);
+  background: var(--panel-hover);
+}
+
+.ProfileLink svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  opacity: 0.7;
+}
+
+.ProfileActions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 28px;
+  flex-wrap: wrap;
+}
+
+.ProfileSocials {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.ProfileSocialLink {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.ProfileSocialLink:hover {
+  border-color: var(--border-light);
+}
+
+.ProfileSocialLink svg {
+  width: 18px;
+  height: 18px;
+}
+
+.ProfileEditForm {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 500px;
+  margin: 24px auto 0;
+  text-align: left;
+}
+
+.FormGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.FormLabel {
+  font-weight: 700;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.FormInput,
+.FormTextarea,
+.FormSelect {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 12px 16px;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: var(--radius-md);
+}
+
+.FormInput:focus,
+.FormTextarea:focus,
+.FormSelect:focus {
+  border-color: var(--border-light);
+  outline: none;
+}
+
+.FormTextarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.LinkRow {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.LinkRow input {
+  flex: 1;
+}
+
+.RemoveLink {
+  background: var(--danger);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius-sm);
+  width: 36px;
+  height: 36px;
+  cursor: pointer;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.AdminPage {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 24px 80px;
+}
+
+.AdminTabs {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+  padding: 6px;
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+}
+
+.AdminTab {
+  background: transparent;
+  border: none;
+  color: var(--text-secondary);
+  padding: 10px 20px;
+  font-weight: 700;
+  font-size: 13px;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  font-family: "Inter", sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.AdminTab:hover {
+  color: var(--text);
+  background: var(--button-bg);
+}
+
+.AdminTab.active {
+  color: #fff;
+  background: var(--button-bg);
+}
+
+.AdminTab svg {
+  width: 16px;
+  height: 16px;
+}
+
+.AdminPanel {
+  display: none;
+}
+.AdminPanel.active {
+  display: block;
+}
+
+.AdminPanel h3 {
+  margin-top: 0;
+  font-size: 1.3rem;
+}
+
+.AdminAuthRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+  padding: 18px 22px;
+  background: var(--glass);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--glass-border);
+}
+
+.AdminMuted {
+  color: var(--text-secondary);
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.LogsContainer {
+  border: 1px solid var(--border);
+  background: var(--panel);
+  border-radius: var(--radius-lg);
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.LogEntry {
+  padding: 12px 18px;
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+  font-family: monospace;
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.LogEntry:hover {
+  background: var(--panel-hover);
+}
+.LogEntry:last-child {
+  border-bottom: none;
+}
+
+.LogTime {
+  color: var(--muted);
+  flex-shrink: 0;
+  font-size: 12px;
+  min-width: 80px;
+}
+
+.LogAction {
+  font-weight: 700;
+  color: var(--accent);
+  flex-shrink: 0;
+  min-width: 100px;
+}
+
+.LogDetails {
+  color: var(--text-secondary);
+  word-break: break-word;
+}
+
+.AppealItem {
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  margin-bottom: 14px;
+}
+
+.AppealHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.AppealBadge {
+  padding: 4px 14px;
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.AppealBadge.pending {
+  background: var(--warning);
+  color: #000;
+}
+.AppealBadge.approved {
+  background: var(--success);
+  color: #000;
+}
+.AppealBadge.rejected {
+  background: var(--danger);
+  color: #fff;
+}
+.AppealBadge.reviewing {
+  background: var(--info);
+  color: #fff;
+}
+
+.AppealActions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.AppealText {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.AppealCard {
+  border: 1px solid var(--glass-border);
+  background: var(--glass);
+  border-radius: var(--radius-2xl);
+  padding: 36px;
+  margin: 0 auto;
+  max-width: 700px;
+}
+
+.AppealCard h3 {
+  margin-top: 0;
+}
+
+.AppealForm {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.UsersCard {
+  border: 1px solid var(--glass-border);
+  background: var(--glass);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.UsersHeader {
+  display: grid;
+  grid-template-columns: 44px 1.2fr 1fr 1.4fr;
+  gap: 8px;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--border);
+  font-weight: 700;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.UsersList {
+  display: flex;
+  flex-direction: column;
+}
+
+.UserRow {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 44px 1.2fr 1fr 1.4fr;
+  gap: 8px;
+  padding: 12px 18px;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+  cursor: pointer;
+  text-align: left;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  align-items: center;
+}
+
+.UserRow:last-child {
+  border-bottom: none;
+}
+.UserRow:hover {
+  background: var(--panel-hover);
+}
+.UserRow:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+.UserAvatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  background: var(--bg);
+  border: 2px solid var(--border);
+  flex-shrink: 0;
+}
+
+.RankSection {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  margin-bottom: 16px;
+  overflow: hidden;
+}
+
+.RankHeader {
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 1rem;
+}
+
+.RankMembers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 12px 14px;
+}
+
+.RankMember {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text);
+  text-decoration: none;
+  font-size: 13px;
+}
+.RankMember:hover {
+  border-color: var(--accent);
+}
+
+.RankMemberAvatar {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.UserAvatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.UserCell {
+  display: flex;
+  align-items: center;
+  font-weight: 600;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.UserRank {
+  font-weight: 800;
+  font-size: 0.85rem;
+}
+
+.Toast {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  padding: 16px 24px;
+  border-radius: var(--radius-lg);
+  box-shadow: 0 16px 48px var(--shadow-lg);
+  z-index: 3000;
+  display: none;
+  align-items: center;
+  gap: 10px;
+  max-width: 400px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.Toast.show {
+  display: flex;
+}
+
+.Spinner {
+  text-align: center;
+  padding: 16px;
+  color: var(--text-secondary);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.Spinner::after {
+  content: "⏳";
+}
+
+.Modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  z-index: 2000;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.Modal.active {
+  display: flex;
+}
+
+.ModalContent {
+  background: var(--bg-secondary);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-2xl);
+  padding: 36px;
+  max-width: 500px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 32px 80px var(--shadow-lg);
+}
+
+.ModalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.ModalTitle {
+  font-size: 1.4rem;
+  font-weight: 900;
+}
+
+.ModalClose {
+  background: var(--danger);
+  color: #fff;
+  border: none;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.EmptyState {
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--text-secondary);
+}
+
+.EmptyState svg {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 12px;
+  opacity: 0.3;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--muted);
+}
+
+.SearchBar {
+  position: relative;
+  max-width: 400px;
+  margin: 0 auto 24px;
+}
+
+.SearchBar input {
+  width: 100%;
+  padding: 12px 16px 12px 44px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  color: var(--text);
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: var(--radius-lg);
+}
+
+.SearchBar input:focus {
+  border-color: var(--border-light);
+  outline: none;
+}
+
+.SearchBar svg {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 18px;
+  height: 18px;
+  color: var(--muted);
+  pointer-events: none;
+}
+
+.DiscordBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 22px;
+  background: var(--button-bg);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.DiscordBtn:hover {
+  background: var(--button-hover-bg);
+}
+
+.DiscordBtn svg {
+  width: 18px;
+  height: 18px;
+}
+
+.PageTitle {
+  text-align: center;
+  font-size: 2rem;
+  margin: 0 0 8px;
+  color: var(--text);
+}
+
+.PageSubtitle {
+  text-align: center;
+  color: var(--text-secondary);
+  margin: 0 0 28px;
+  font-size: 1rem;
+}
+
+.Badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 10px;
+  border-radius: var(--radius-sm);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.Badge.success {
+  background: var(--success);
+  color: #000;
+}
+.Badge.danger {
+  background: var(--danger);
+  color: #fff;
+}
+.Badge.warning {
+  background: var(--warning);
+  color: #000;
+}
+.Badge.info {
+  background: var(--info);
+  color: #fff;
+}
+.Badge.muted {
+  background: var(--muted);
+  color: #fff;
+}
+
+.UserNavInfo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 4px 12px 4px 4px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  cursor: pointer;
+}
+
+.UserNavInfo:hover {
+  background: var(--panel-hover);
+}
+
+.UserNavAvatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid var(--border);
+  flex-shrink: 0;
+}
+
+.UserNavAvatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.UserNavName {
+  font-weight: 700;
+  font-size: 13px;
+  max-width: 120px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.UserNavBadge {
+  font-size: 10px;
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+  background: var(--button-bg);
+  color: var(--text);
+  font-weight: 800;
+}
+
+.UserDropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 8px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  min-width: 200px;
+  box-shadow: 0 16px 48px var(--shadow-lg);
+  overflow: hidden;
+  z-index: 1000;
+  display: none;
+}
+
+.UserDropdown.active {
+  display: block;
+}
+
+.UserDropdownItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.UserDropdownItem:hover {
+  background: var(--panel);
+}
+
+.UserDropdownItem svg {
+  width: 18px;
+  height: 18px;
+  opacity: 0.7;
+}
+
+.UserDropdownItem.danger {
+  color: var(--danger);
+}
+
+.UserDropdownDivider {
+  height: 1px;
+  background: var(--border);
+  margin: 4px 0;
+}
+
+.UserGridCardContextMenu {
+  position: absolute;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  min-width: 180px;
+  box-shadow: 0 16px 48px var(--shadow-lg);
+  overflow: hidden;
+  z-index: 1000;
+  display: none;
+}
+
+.UserGridCardContextMenu.active {
+  display: block;
+}
+
+.ContextMenuItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.ContextMenuItem:hover {
+  background: var(--panel);
+}
+
+.ContextMenuItem svg {
+  width: 16px;
+  height: 16px;
+  opacity: 0.7;
+}
+
+.ProfileBanner {
+  height: 180px;
+  border-radius: var(--radius-2xl) var(--radius-2xl) 0 0;
+  margin: -48px -40px 0;
+  position: relative;
+  overflow: hidden;
+  background: var(--button-bg);
+}
+
+.ProfileBanner::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 80px;
+  background: linear-gradient(transparent, var(--bg-secondary));
+  opacity: 0.8;
+}
+
+.ProfileHeader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: -60px;
+  position: relative;
+  z-index: 10;
+}
+
+.ProfileHeaderAvatar {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: 5px solid var(--bg-secondary);
+  box-shadow: 0 8px 32px var(--shadow);
+  overflow: hidden;
+  background: var(--bg);
+}
+
+.ProfileHeaderAvatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ProfileHeaderBadges {
+  display: flex;
+  gap: 6px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.ProfileHeaderBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 14px;
+  border-radius: var(--radius-lg);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.ProfileHeaderBadge.admin {
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+  color: #000;
+}
+
+.ProfileHeaderBadge.staff {
+  background: linear-gradient(135deg, #8b5cf6, #7c3aed);
+  color: #fff;
+}
+
+.ProfileHeaderBadge.member {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+}
+
+.ProfileHeaderName {
+  font-size: 2.2rem;
+  font-weight: 900;
+  margin-top: 12px;
+}
+
+.ProfileHeaderSubtitle {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-top: 4px;
+}
+
+.ProfileSection {
+  margin-top: 28px;
+}
+
+.ProfileSectionTitle {
+  font-weight: 800;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--text-secondary);
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ProfileSectionTitle svg {
+  width: 18px;
+  height: 18px;
+  opacity: 0.5;
+}
+
+.ProfileBioBox {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 20px;
+  line-height: 1.8;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+.ProfileLinksGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 10px;
+}
+
+.ProfileLinkCard {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 18px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.ProfileLinkCard:hover {
+  border-color: var(--border-light);
+}
+
+.ProfileLinkCard svg {
+  width: 20px;
+  height: 20px;
+  opacity: 0.7;
+  flex-shrink: 0;
+}
+
+.ProfileSocialBar {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.ProfileSocialButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  text-decoration: none;
+  color: var(--text);
+}
+
+.ProfileSocialButton:hover {
+  border-color: var(--border-light);
+  background: var(--panel-hover);
+}
+
+.ProfileSocialButton svg {
+  width: 22px;
+  height: 22px;
+}
+
+.QuickActionBar {
+  display: flex;
+  gap: 8px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.PageHeader {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.PageHeader h1 {
+  font-size: 2.2rem;
+  margin: 0 0 8px;
+  color: var(--text);
+}
+
+.PageHeader p {
+  color: var(--text-secondary);
+  margin: 0;
+  font-weight: 600;
+}
+
+.AppealStatusTracker {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 20px 0;
+}
+
+.StatusStep {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  max-width: 120px;
+}
+
+.StatusStepIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--panel);
+  border: 2px solid var(--border);
+}
+
+.StatusStep.active .StatusStepIcon {
+  background: var(--button-bg);
+  border-color: var(--border);
+  color: var(--text);
+}
+
+.StatusStep.completed .StatusStepIcon {
+  background: var(--success);
+  border-color: transparent;
+  color: #fff;
+}
+
+.StatusStepLabel {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.StatusStep.active .StatusStepLabel,
+.StatusStep.completed .StatusStepLabel {
+  color: var(--text);
+}
+
+.StatusConnector {
+  width: 60px;
+  height: 2px;
+  background: var(--border);
+  margin-bottom: 24px;
+}
+
+.StatusConnector.completed {
+  background: var(--success);
+}
+
+.AdminStatGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.AdminStatCard {
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-xl);
+  padding: 20px;
+  text-align: center;
+}
+
+.AdminStatCard h4 {
+  margin: 0 0 8px;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--text-secondary);
+}
+
+.AdminStatCard .value {
+  font-size: 2rem;
+  font-weight: 900;
+  color: var(--text);
+}
+
+.LogsSearchBar {
+  margin-bottom: 16px;
+}
+
+.TabCounter {
+  margin-left: 6px;
+  padding: 2px 8px;
+  background: var(--danger);
+  color: #fff;
+  border-radius: 10px;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.TabCounter.muted {
+  background: var(--muted);
+}

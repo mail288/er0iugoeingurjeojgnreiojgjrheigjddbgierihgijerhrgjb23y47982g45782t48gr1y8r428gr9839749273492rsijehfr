@@ -1,0 +1,181 @@
+@media (max-width: 900px) {
+  body {
+    padding-top: 64px;
+  }
+
+  .TopNav {
+    height: 64px;
+    padding: 0 12px;
+  }
+
+  .TopNavLogo span {
+    display: none;
+  }
+
+  .TopNavLinks {
+    gap: 2px;
+  }
+
+  .TopNavLink {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+
+  .TopNavLink span {
+    display: none;
+  }
+
+  #MainBot {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 16px;
+    gap: 40px;
+    min-height: auto;
+  }
+
+  #MainBot > img {
+    height: 200px;
+    width: 200px;
+    opacity: 0.5;
+  }
+
+  .LogoText h1 {
+    font-size: 1.6rem;
+  }
+
+  .LogoText h3 {
+    font-size: 0.9rem;
+  }
+
+  .LogoText .TopActions,
+  .LogoText > nav {
+    justify-content: center;
+  }
+
+  .AboutCard {
+    flex-direction: column;
+    text-align: center;
+    padding: 24px 0;
+    gap: 20px;
+  }
+
+  .AboutCard > img {
+    width: 100%;
+    height: 200px;
+  }
+
+  .AboutCard > div h2 {
+    font-size: 1.3rem;
+  }
+
+  .StatsCard {
+    padding: 28px 16px;
+    gap: 12px;
+  }
+
+  .StatBox {
+    width: 140px;
+    padding: 18px 12px;
+  }
+
+  .StatBox svg {
+    height: 24px;
+    width: 24px;
+  }
+
+  .counter {
+    font-size: 1.4rem;
+  }
+
+  .UserGrid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 12px;
+  }
+
+  .UserGridAvatar {
+    width: 60px;
+    height: 60px;
+  }
+
+  .UserGridName {
+    font-size: 0.95rem;
+  }
+
+  .ProfileCard {
+    padding: 28px 20px;
+  }
+
+  .ProfileCardAvatar {
+    width: 90px;
+    height: 90px;
+  }
+
+  .ProfileCardName {
+    font-size: 1.4rem;
+  }
+
+  .ProfileLinks {
+    max-width: 100%;
+  }
+
+  .AdminPage {
+    padding: 24px 16px 60px;
+  }
+
+  .AdminTabs {
+    gap: 4px;
+    padding: 4px;
+  }
+
+  .AdminTab {
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+
+  .AdminTab span {
+    display: none;
+  }
+
+  .UsersHeader,
+  .UserRow {
+    grid-template-columns: 36px 1fr 1fr;
+  }
+
+  .UserRow > div:nth-child(4),
+  .UsersHeader > div:nth-child(4) {
+    display: none;
+  }
+
+  .AppealCard {
+    padding: 24px 18px;
+  }
+
+  #about {
+    padding: 0 16px;
+  }
+
+  #footer {
+    padding: 40px 16px 24px;
+  }
+
+  .Toast {
+    bottom: 16px;
+    right: 16px;
+    left: 16px;
+    max-width: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .UserGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .StatBox {
+    width: 130px;
+  }
+
+  .TopNavLink {
+    padding: 6px 8px;
+  }
+}

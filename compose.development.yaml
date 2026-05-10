@@ -1,0 +1,15 @@
+name: landing-development
+
+services:
+  landing:
+    build:
+      context: ./
+
+    volumes:
+      - ./src/public:/app/src/public:ro
+
+    ports:
+      - 8000:8000
+
+    environment:
+      APP_MODE: development

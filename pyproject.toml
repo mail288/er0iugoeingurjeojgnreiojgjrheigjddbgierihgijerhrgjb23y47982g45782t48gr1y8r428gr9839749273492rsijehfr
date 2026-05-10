@@ -1,0 +1,43 @@
+[project]
+name = "landing"
+version = "0.1.0"
+description = "The Fluff Network landing page"
+requires-python = ">=3.12"
+dependencies = [
+  "requests",
+  "websockets",
+  "fastapi",
+  "pillow>=11.1",
+  "uvicorn",
+  "easy-pil",
+  "aiofiles",
+  "starlette",
+  "itsdangerous",
+  "jinja2",
+  "python-multipart",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = [
+    "E",  # pycodestyle errors
+    "W",  # pycodestyle warnings
+    "F",  # pyflakes
+    "I",  # isort
+    "N",  # pep8-naming
+    "UP", # pyupgrade
+]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+
+[dependency-groups]
+dev = [
+  "ruff>=0.8.0",
+  "bandit>=1.8.0",
+  "mypy>=1.19.1",
+]

@@ -1,0 +1,33 @@
+{
+  "name": "@thefluffnetwork/landing",
+  "private": true,
+  "packageManager": "pnpm@10.26.1",
+  "scripts": {
+    "js:format": "biome check --fix .",
+    "js:lint": "biome check .",
+    "js:typecheck": "tsc",
+
+    "py:format": "uv run ruff format src",
+    "py:lint": "uv run ruff format --diff src && uv run ruff check src",
+    "py:typecheck": "uv run mypy src",
+    "py:bandit": " uv run bandit -r src",
+
+    "format": "pnpm js:format && pnpm py:format",
+    "lint": "pnpm js:lint && pnpm py:lint",
+    "typecheck": "pnpm js:typecheck && pnpm py:typecheck",
+
+    "dev": "uv run src/main.py",
+    "start": "uv run src/main.py",
+
+    "deploy:dev": "docker compose -f compose.yaml -f compose.development.yaml up -d --build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thefluffnetwork/landing.git"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.3.10",
+    "@tsconfig/strictest": "^2.0.8",
+    "typescript": "^5.9.3"
+  }
+}

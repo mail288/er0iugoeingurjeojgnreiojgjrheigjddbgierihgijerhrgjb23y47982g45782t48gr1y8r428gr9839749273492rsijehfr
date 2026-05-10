@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Страница не найдена</title>
+    <link rel="icon" type="image/x-icon" href="/assets/favicon.ico">
+    <link rel="stylesheet" href="/styles/style.css">
+    <link rel="stylesheet" href="/styles/media.css">
+    <style>
+    #main {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      z-index: 0;
+    }
+
+    #main > #header {
+      max-width: none;
+      width: 100%;
+    }
+
+    .NotFoundBox {
+      max-width: 1100px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 0 20px;
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      z-index: 5;
+      box-sizing: border-box;
+    }
+
+    .NotFoundCard {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 32px 28px;
+      box-shadow: 0 8px 32px var(--shadow);
+      width: min(560px, 100%);
+      box-sizing: border-box;
+    }
+
+    .NotFoundCode {
+      font-weight: 700;
+      font-size: clamp(64px, 10vw, 120px);
+      line-height: 1;
+      margin: 0 0 10px;
+    }
+
+    .NotFoundTitle {
+      margin: 0 0 10px;
+      font-size: clamp(22px, 3vw, 32px);
+    }
+
+    .NotFoundText {
+      margin: 0 0 22px;
+      opacity: 0.85;
+      font-style: oblique;
+      max-width: 60ch;
+      text-wrap: balance;
+    }
+
+    .NotFoundActions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .NotFoundActions a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-sizing: border-box;
+      max-width: 100%;
+      white-space: normal;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+
+    @media (max-width: 520px) {
+      .NotFoundBox {
+        padding: 0 14px;
+      }
+
+      .NotFoundCard {
+        padding: 20px 16px;
+        border-radius: 18px;
+      }
+
+      .NotFoundActions {
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+      }
+
+      .NotFoundActions a {
+        width: 100%;
+      }
+
+      .NotFoundActions a.button {
+        padding-left: 18px;
+        padding-right: 18px;
+        line-height: 1.2;
+      }
+    }
+    </style>
+  </head>
+
+  <body>
+    <div id="main">
+      <header id="header">
+        <nav>
+          <div class="logo" style="display: flex; align-items: center; gap: 10px; padding: 20px 24px;">
+            🐾
+            <h1 style="font-size: 1.2rem; margin: 0;">The Fluff Network</h1>
+          </div>
+        </nav>
+      </header>
+
+      <main class="NotFoundBox">
+        <section class="NotFoundCard">
+          <p class="NotFoundCode">404</p>
+          <h2 class="NotFoundTitle">Страница не найдена</h2>
+          <p class="NotFoundText">
+            Похоже, вы перешли по неправильной ссылке или страница была
+            перемещена. Проверим маршрут и вернёмся домой?
+          </p>
+
+          <div class="NotFoundActions">
+            <a class="button" href="/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10l-8-8-8 8"/><path d="M4 10v9a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-9"/><path d="M9 21v-7h6v7"/><line x1="15" y1="4" x2="15" y2="6"/></svg> Вернуться на главную</a>
+            <a class="button" href="https://discord.gg/thefluffnetwork" target="_blank" rel="noopener noreferrer"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.492c-1.53-.69-3.17-1.2-4.885-1.49a.075.075 0 0 0-.079.036c-.21.369-.444.85-.608 1.23a18.6 18.6 0 0 0-5.487 0a12 12 0 0 0-.617-1.23A.08.08 0 0 0 8.562 3c-1.714.29-3.354.8-4.885 1.491a.1.1 0 0 0-.032.027C.533 9.093-.32 13.555.099 17.961a.08.08 0 0 0 .031.055a20 20 0 0 0 5.993 2.98a.08.08 0 0 0 .084-.026a14 14 0 0 0 1.226-1.963a.074.074 0 0 0-.041-.104a13 13 0 0 1-1.872-.878a.075.075 0 0 1-.008-.125q.19-.14.372-.287a.08.08 0 0 1 .078-.01c3.927 1.764 8.18 1.764 12.061 0a.08.08 0 0 1 .079.009q.18.148.372.288a.075.075 0 0 1-.006.125q-.895.515-1.873.877a.075.075 0 0 0-.041.105c.36.687.772 1.341 1.225 1.962a.08.08 0 0 0 .084.028a20 20 0 0 0 6.002-2.981a.08.08 0 0 0 .032-.054c.5-5.094-.838-9.52-3.549-13.442a.06.06 0 0 0-.031-.028"/></svg> Наш Discord</a>
+          </div>
+        </section>
+      </main>
+
+      <footer id="footer">
+        <div id="FooterBox">
+          <p>&copy; 2025 The Fluff Network. Все права защищены.</p>
+        </div>
+      </footer>
+    </div>
+
+    <script src="/scripts/nav.js"></script>
+  </body>
+</html>

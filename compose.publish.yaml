@@ -1,0 +1,7 @@
+services:
+  langing:
+    build:
+      context: ./
+      tags:
+        - ghcr.io/thefluffnetwork/landing:${GIT_COMMIT_HASH}
+        - ghcr.io/thefluffnetwork/landing:latest

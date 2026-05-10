@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" type="text/css" href="styles/style.css">
+  <link rel="stylesheet" type="text/css" href="styles/media.css">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <title>Профиль — The Fluff Network</title>
+</head>
+<body>
+  <nav class="TopNav">
+    <div class="TopNavInner">
+      <a class="TopNavLogo" href="/">
+        🐾 <span>The Fluff Network</span>
+      </a>
+
+      <div class="TopNavLinks">
+        <a class="TopNavLink" href="/">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10l-8-8-8 8"/><path d="M4 10v9a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-9"/><path d="M9 21v-7h6v7"/><line x1="15" y1="4" x2="15" y2="6"/></svg>
+          <span>Главная</span>
+        </a>
+        <a class="TopNavLink" href="/users.html">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          <span>Пользователи</span>
+        </a>
+        <a class="TopNavLink" href="/admin">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 9.5-8 10-4.5-.5-8-5-8-10V6l8-4z"/><path d="M9 12l2 2 4-4"/></svg>
+          <span>Админ</span>
+        </a>
+        <a class="TopNavLink" href="/appeals.html">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          <span>Апелляции</span>
+        </a>
+        <a class="TopNavLink" href="/auth/discord">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.492c-1.53-.69-3.17-1.2-4.885-1.49a.075.075 0 0 0-.079.036c-.21.369-.444.85-.608 1.23a18.6 18.6 0 0 0-5.487 0a12 12 0 0 0-.617-1.23A.08.08 0 0 0 8.562 3c-1.714.29-3.354.8-4.885 1.491a.1.1 0 0 0-.032.027C.533 9.093-.32 13.555.099 17.961a.08.08 0 0 0 .031.055a20 20 0 0 0 5.993 2.98a.08.08 0 0 0 .084-.026a14 14 0 0 0 1.226-1.963a.074.074 0 0 0-.041-.104a13 13 0 0 1-1.872-.878a.075.075 0 0 1-.008-.125q.19-.14.372-.287a.08.08 0 0 1 .078-.01c3.927 1.764 8.18 1.764 12.061 0a.08.08 0 0 1 .079.009q.18.148.372.288a.075.075 0 0 1-.006.125q-.895.515-1.873.877a.075.075 0 0 0-.041.105c.36.687.772 1.341 1.225 1.962a.08.08 0 0 0 .084.028a20 20 0 0 0 6.002-2.981a.08.08 0 0 0 .032-.054c.5-5.094-.838-9.52-3.549-13.442a.06.06 0 0 0-.031-.028"/></svg>
+          <span>Войти</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main">
+    <div class="ProfilePage">
+      <div style="margin-bottom: 20px; display: flex; gap: 10px;">
+        <a class="button glass small" href="/users.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg> Назад к списку</a>
+      </div>
+
+      <div class="ProfileCard" id="profileView">
+        <div class="ProfileCardAvatar" id="profileAvatar">
+          <span style="font-size: 2.5rem;">
+            <svg width="40" height="40" viewBox="0 0 32 32" fill="currentColor"><path d="M21.214 0c-4.161 0-8.292 0-12.411.042c0 .063-.083.063-.12.104a14 14 0 0 0-4.88 3.427c-1.12 1.161-2.031 2.531-2.75 4a20 20 0 0 0-.734 1.599c-.026.109-.063.266-.172.333v8.297c.068.104.068.266.109.396a11.53 11.53 0 0 0 4.557 6.443c.042.042.068.12.146.078c-.036-.036-.036-.078-.078-.104c-.318-.479-.615-.922-.896-1.385a12.14 12.14 0 0 1-1.703-7.427a13.4 13.4 0 0 1 2.281-6.042a30.7 30.7 0 0 1 4.849-5.573a17.4 17.4 0 0 1 4.349-2.88A11.8 11.8 0 0 1 19.652.266c.938.083 1.854.229 2.76.359l.255.042c.104.042.172.042.281.042c-.51-.214-1.016-.443-1.521-.589c-.068-.026-.135-.026-.214-.104zM19 .88c-.573.026-1.12.068-1.693.172c-.99.188-1.922.479-2.87.776q-1.001.313-1.917.823c-.026 0-.109 0-.109.083h.068a37 37 0 0 1 4.068-.443c.682-.036 1.411 0 2.094.109c1.01.146 1.958.521 2.828 1.026a14.4 14.4 0 0 1 5.865 6.266a20.2 20.2 0 0 1 1.839 7.24c.083.87.083 1.786.042 2.693l-.109 1.521c-.036.443-.104.88-.182 1.323a8.5 8.5 0 0 1-.359 1.557a15.7 15.7 0 0 1-2.068 3.641c-.656.88-1.401 1.682-2.135 2.479c-.104.109-.172.172-.255.292c.083 0 .083-.036.109-.036a23 23 0 0 0 3.078-2.146a14.54 14.54 0 0 0 4.271-5.938l.224-.547h.042v7.828c0 .026 0-12.224.026-20c0 .026 0 .068-.026.094l-.042-.12a14.4 14.4 0 0 0-2.026-3.641a13 13 0 0 0-4.161-3.521A13 13 0 0 0 19.003.88z"/></svg>
+          </span>
+        </div>
+        <div class="ProfileCardRank" id="profileRank">—</div>
+        <div class="ProfileCardName" id="profileName">Загрузка...</div>
+        <div class="ProfileCardId" id="profileId"></div>
+        <div class="ProfileCardStatus" id="profileStatus" style="display: none;"></div>
+        <div class="ProfileCardBio" id="profileBio"></div>
+
+        <div class="ProfileSocials" id="profileSocials"></div>
+
+        <div class="ProfileLinks" id="profileLinks"></div>
+
+        <div class="ProfileActions" id="profileActions">
+          <a class="button accent" id="openDiscordBtn" href="#" target="_blank"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.317 4.492c-1.53-.69-3.17-1.2-4.885-1.49a.075.075 0 0 0-.079.036c-.21.369-.444.85-.608 1.23a18.6 18.6 0 0 0-5.487 0a12 12 0 0 0-.617-1.23A.08.08 0 0 0 8.562 3c-1.714.29-3.354.8-4.885 1.491a.1.1 0 0 0-.032.027C.533 9.093-.32 13.555.099 17.961a.08.08 0 0 0 .031.055a20 20 0 0 0 5.993 2.98a.08.08 0 0 0 .084-.026a14 14 0 0 0 1.226-1.963a.074.074 0 0 0-.041-.104a13 13 0 0 1-1.872-.878a.075.075 0 0 1-.008-.125q.19-.14.372-.287a.08.08 0 0 1 .078-.01c3.927 1.764 8.18 1.764 12.061 0a.08.08 0 0 1 .079.009q.18.148.372.288a.075.075 0 0 1-.006.125q-.895.515-1.873.877a.075.075 0 0 0-.041.105c.36.687.772 1.341 1.225 1.962a.08.08 0 0 0 .084.028a20 20 0 0 0 6.002-2.981a.08.08 0 0 0 .032-.054c.5-5.094-.838-9.52-3.549-13.442a.06.06 0 0 0-.031-.028"/></svg> Открыть в Discord</a>
+          <button class="button glass" id="editProfileBtn" style="display: none;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg> Редактировать</button>
+        </div>
+      </div>
+
+      <div id="profileEdit" style="display: none; margin-top: 24px;" class="ProfileCard">
+        <h3 style="margin: 0 0 16px;">Редактировать профиль</h3>
+
+        <div class="ProfileEditForm">
+          <div class="FormGroup">
+            <label class="FormLabel">Статус</label>
+            <input type="text" id="editStatus" class="FormInput" placeholder="Например: доступен, занят, отошёл..." maxlength="60">
+          </div>
+
+          <div class="FormGroup">
+            <label class="FormLabel">О себе</label>
+            <textarea id="editBio" class="FormTextarea" placeholder="Расскажите о себе..." maxlength="500"></textarea>
+          </div>
+
+          <div class="FormGroup">
+            <label class="FormLabel">Ссылки</label>
+            <div id="editLinks"></div>
+            <button class="button small glass" type="button" id="addLinkBtn" style="margin-top: 4px;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg> Добавить ссылку</button>
+          </div>
+
+          <div class="FormGroup">
+            <label class="FormLabel">Социальные сети</label>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px;">
+              <input type="text" id="editSocialTelegram" class="FormInput" placeholder="Telegram URL">
+              <input type="text" id="editSocialTwitter" class="FormInput" placeholder="Twitter / X URL">
+              <input type="text" id="editSocialGithub" class="FormInput" placeholder="GitHub URL">
+              <input type="text" id="editSocialYouTube" class="FormInput" placeholder="YouTube URL">
+            </div>
+          </div>
+
+          <div style="display: flex; gap: 12px; margin-top: 8px;">
+            <button class="button success" id="saveProfileBtn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg> Сохранить</button>
+            <button class="button glass" id="cancelEditBtn">Отмена</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="scripts/profile.js"></script>
+</body>
+</html>
